@@ -1,0 +1,3 @@
+# torch / torchvision / transformers：直接使用 Colab 內建的版本，不需要另外安裝
+medmnist==3.0.2
+peft>=0.15
